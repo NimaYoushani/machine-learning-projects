@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:4338CA,100:0F766E&height=180&section=header&text=Machine%20Learning%20Projects&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Experiments%20in%20Recommendation%20and%20Classification&descAlignY=60&descSize=14" alt="Machine Learning Projects banner" width="100%" />
+  <img src="assets/banner.svg" alt="Machine Learning Projects banner" width="100%" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Machine%20Learning-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
